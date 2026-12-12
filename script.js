@@ -1,16 +1,31 @@
 
 $(document).ready(function () {
 
-    // TOGGLE SIDEBAR
-    $("#toggleSidebar").on("click", function () {
+  // TOGGLE SIDEBAR
+$("#toggleSidebar").on("click", function () {
+
+    if (window.innerWidth <= 768) {
+        $("body").toggleClass("sidebar-open");
+    } else {
         $("body").toggleClass("sidebar-hidden");
 
         localStorage.setItem(
             "sidebarHidden",
             $("body").hasClass("sidebar-hidden")
         );
-    });
-    
+    }
+
+});
+
+// TUTUP SIDEBAR KETIKA OVERLAY DIKLIK
+$(document).on("click", ".sidebar-overlay", function () {
+    $("body").removeClass("sidebar-open");
+});
+    $(".sidebar a").on("click", function () {
+    if (window.innerWidth <= 768) {
+        $("body").removeClass("sidebar-open");
+    }
+});
 
     // MEMULIHKAN KONDISI SIDEBAR
     if (localStorage.getItem("sidebarHidden") === "true") {
