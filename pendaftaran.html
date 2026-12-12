@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMS - Pendaftaran</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+    <div class="logo">SeminarKu<small>SEMINAR KEWIRAUSAHAAN</small></div>
+    <div class="menu-title">MENU UTAMA</div>
+    <a href="index.html"><i class="bi bi-grid"></i> Dashboard</a>
+    <a href="event.html"><i class="bi bi-calendar-event"></i> Event</a>
+    <a class="active" href="pendaftaran.html"><i class="bi bi-person-plus"></i> Pendaftaran</a>
+    <a href="pembayaran.html"><i class="bi bi-credit-card"></i> Pembayaran</a>
+    <a href="sertifikasi.html"><i class="bi bi-award"></i> Sertifikat</a>
+    <div class="sidebar-bottom">SeminarKu © 2026<br>Seminar Kewirausahaan</div>
+</aside>
+
+<main class="main-content">
+    
+<nav class="topbar">
+    <div class="d-flex align-items-center gap-3">
+        <button id="toggleSidebar" class="icon-button">
+            <i class="bi bi-list"></i>
+        </button>
+        <span>Pembayaran</span>
+    </div>
+
+    <div class="d-flex align-items-center gap-3">
+        <button id="toggleTheme" class="icon-button">
+            <i class="bi bi-moon-stars-fill"></i>
+        </button>
+        <span><i class="bi bi-person-circle"></i> Peserta</span>
+    </div>
+</nav>
+
+
+    <div class="container content">
+        <div class="page-heading">
+            <h4>Formulir Pendaftaran</h4>
+            <p>Isi data diri untuk mengikuti seminar.</p>
+        </div>
+
+        <div class="form-card">
+            <form id="formPendaftaran">
+                <div class="mb-3">
+                    <label>Nama Lengkap</label>
+                    <input type="text" id="nama" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label>Asal Instansi</label>
+                    <input type="text" id="nim" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label>Email</label>
+                    <input type="email" id="email" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label>Nomor WhatsApp</label>
+                    <input type="tel" id="telepon" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label>Pilih Seminar</label>
+                    <select id="pilihEvent" class="form-select" required>
+                        <option value="">-- Pilih Seminar --</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label>Jenis Tiket</label>
+                    <select id="jenisTiket" class="form-select">
+                        <option value="Reguler">Reguler</option>
+                        <option value="VIP">VIP (+Rp50.000)</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label>Jumlah Tiket</label>
+                    <input type="number" id="jumlahTiket" class="form-control"
+                    value="1" min="1" max="5" required>
+                </div>
+
+                <div class="total-box">
+                    Total Pembayaran:
+                    <h3 id="totalHarga">Rp0</h3>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 mt-3">
+                    Lanjutkan ke Pembayaran
+                </button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
