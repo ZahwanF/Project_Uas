@@ -745,3 +745,200 @@ body[data-theme="dark"] .text-muted {
         display: block;
     }
 }
+/* ==================================
+   PERBAIKAN DARK MODE EMS
+================================== */
+
+body[data-theme="dark"] {
+    background: #111827 !important;
+    color: #f1f5f9 !important;
+}
+
+/* MAIN CONTENT */
+body[data-theme="dark"] .main-content,
+body[data-theme="dark"] .content {
+    background: #111827 !important;
+    color: #f1f5f9 !important;
+}
+
+/* TOPBAR */
+body[data-theme="dark"] .topbar {
+    background: #1e293b !important;
+    color: #ffffff !important;
+}
+
+/* JUDUL HALAMAN */
+body[data-theme="dark"] .page-heading h4 {
+    color: #38a4ff !important;
+}
+
+body[data-theme="dark"] .page-heading p {
+    color: #cbd5e1 !important;
+}
+
+/* DASHBOARD STATISTIK */
+body[data-theme="dark"] .stat-card {
+    background: #1e293b !important;
+    color: #f8fafc !important;
+}
+
+body[data-theme="dark"] .stat-card p {
+    color: #cbd5e1 !important;
+}
+
+body[data-theme="dark"] .stat-card h3 {
+    color: #ffffff !important;
+}
+
+body[data-theme="dark"] .stat-card i {
+    color: #38a4ff !important;
+}
+
+/* EVENT */
+body[data-theme="dark"] .event-card {
+    background: #1e293b !important;
+    color: #f8fafc !important;
+    border-color: #475569 !important;
+}
+
+body[data-theme="dark"] .event-card-body h6 {
+    color: #ffffff !important;
+}
+
+body[data-theme="dark"] .event-card-body p {
+    color: #cbd5e1 !important;
+}
+
+body[data-theme="dark"] .event-date {
+    color: #60a5fa !important;
+}
+
+/* FILTER */
+body[data-theme="dark"] .filter-box {
+    background: #1e293b !important;
+    color: #ffffff !important;
+    border-color: #475569 !important;
+}
+
+/* FORM */
+body[data-theme="dark"] .form-card {
+    background: #1e293b !important;
+    color: #ffffff !important;
+}
+
+body[data-theme="dark"] .form-card label {
+    color: #f8fafc !important;
+}
+
+/* INPUT */
+body[data-theme="dark"] input,
+body[data-theme="dark"] select,
+body[data-theme="dark"] textarea,
+body[data-theme="dark"] .form-control,
+body[data-theme="dark"] .form-select {
+    background: #334155 !important;
+    color: #ffffff !important;
+    border-color: #64748b !important;
+}
+
+body[data-theme="dark"] input::placeholder,
+body[data-theme="dark"] textarea::placeholder {
+    color: #cbd5e1 !important;
+}
+
+/* TABEL */
+body[data-theme="dark"] .table {
+    background: #1e293b !important;
+    color: #ffffff !important;
+    border-color: #475569 !important;
+}
+
+body[data-theme="dark"] .table thead th {
+    background: #334155 !important;
+    color: #ffffff !important;
+}
+
+body[data-theme="dark"] .table tbody td {
+    background: #1e293b !important;
+    color: #f1f5f9 !important;
+    border-color: #475569 !important;
+}
+
+/* TOTAL PEMBAYARAN */
+body[data-theme="dark"] .total-box {
+    background: #1e3a5f !important;
+    color: #93c5fd !important;
+}
+
+/* SERTIFIKASI */
+body[data-theme="dark"] .certificate {
+    background: #ffffff !important;
+    color: #30354a !important;
+}
+
+body[data-theme="dark"] .certificate-inner {
+    background: #fffef8 !important;
+    color: #30354a !important;
+}
+
+/* MODAL */
+body[data-theme="dark"] .modal-content {
+    background: #1e293b !important;
+    color: #ffffff !important;
+}
+
+body[data-theme="dark"] .modal-title,
+body[data-theme="dark"] .modal-body,
+body[data-theme="dark"] .modal-body p,
+body[data-theme="dark"] .modal-body label,
+body[data-theme="dark"] .modal-body span {
+    color: #f8fafc !important;
+}
+
+/* POPUP PEMBAYARAN */
+body[data-theme="dark"] .success-box {
+    background: #ffffff !important;
+    color: #263238 !important;
+}
+
+body[data-theme="dark"] .success-box h3 {
+    color: #263238 !important;
+}
+
+body[data-theme="dark"] .success-box p {
+    color: #64748b !important;
+}
+
+/* TULISAN SEKUNDER */
+body[data-theme="dark"] .text-muted {
+    color: #cbd5e1 !important;
+}
+
+/* FOOTER */
+body[data-theme="dark"] .footer {
+    color: #cbd5e1 !important;
+}
+
+/* TAB */
+body[data-theme="dark"] .view-tabs {
+    border-color: #475569 !important;
+}
+
+body[data-theme="dark"] .view-btn {
+    color: #cbd5e1 !important;
+}
+
+body[data-theme="dark"] .view-btn.active {
+    color: #38a4ff !important;
+}
+
+/* LINK */
+body[data-theme="dark"] a {
+    color: #60a5fa;
+}
+
+/* TOMBOL */
+body[data-theme="dark"] .btn-primary {
+    background: #087ff5 !important;
+    color: #ffffff !important;
+}
