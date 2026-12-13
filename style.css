@@ -837,3 +837,15 @@ body[data-theme="dark"] .success-box {
         display: none !important;
     }
 }
+body:not([data-theme="dark"]) .modal-header .btn-close {
+    filter: none;
+    opacity: 1;
+}
+body[data-theme="dark"] .modal-header .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+    opacity: 1;
+}
+
+.modal-header .btn-close:hover {
+    opacity: 0.7;
+}
